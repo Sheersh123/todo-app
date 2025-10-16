@@ -29,7 +29,7 @@ To spin up the project, simply install Docker Desktop and then run the following
 commands:
 
 ```
-git clone https://github.com/docker/getting-started-todo-app
+git clone https://github.com/Sheersh123/todo-app.git
 cd getting-started-todo-app
 docker compose up --watch
 ```
